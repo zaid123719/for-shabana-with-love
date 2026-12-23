@@ -1,0 +1,17 @@
+FOR SHABANA, WITH LOVE ♡
+THE ROSEWATER EDIT · WINDOWS QUICK START
+
+1. Download the ZIP and choose “Extract All”.
+2. Open the extracted folder named “shabana-birthday-atelier”.
+3. Double-click “preview.bat”.
+4. Edge should open automatically at http://127.0.0.1:4173/ (or the next available port).
+5. Keep the black command window open while viewing the site.
+6. To stop the preview, return to the command window and press Ctrl + C.
+
+IMPORTANT
+- Do not double-click index.html.
+- Do not run preview.bat from inside the ZIP.
+- The preview launcher starts the server from this project folder.
+- Background music starts only after the visitor taps OUR SONG.
+- The last two photos you supplied are used in the birthday hero and memory room.
+- Selected extra gallery photos remain local to the current browser and are not uploaded.
