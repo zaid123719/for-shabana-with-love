@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#170811"/><stop offset=".55" stop-color="#4b1833"/><stop offset="1" stop-color="#1e0915"/></linearGradient><radialGradient id="glow" cx=".65" cy=".44" r=".55"><stop stop-color="#d88ba9" stop-opacity=".45"/><stop offset="1" stop-color="#d88ba9" stop-opacity="0"/></radialGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0d0"/><stop offset=".5" stop-color="#d4ad68"/><stop offset="1" stop-color="#a66f4e"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/><rect width="1200" height="630" fill="url(#glow)"/>
+<circle cx="900" cy="315" r="260" fill="none" stroke="#f0d59c" stroke-opacity=".16"/><circle cx="900" cy="315" r="215" fill="none" stroke="#e7b3c8" stroke-opacity=".12"/>
+<path d="M900 425C878 406 795 350 794 292 793 240 847 220 878 257L900 282 922 257C953 220 1007 240 1006 292 1005 350 922 406 900 425Z" fill="#d58ba9" stroke="#f0d59c" stroke-width="3"/>
+<path d="M900 282 878 257C847 220 793 240 794 292 795 324 836 372 900 425Z" fill="#fff" opacity=".22"/><path d="M900 282 922 257C953 220 1007 240 1006 292 1005 324 964 372 900 425Z" fill="#4b1833" opacity=".22"/><path d="M900 282 900 425" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>
+<text x="100" y="168" fill="#e7c18a" font-family="Georgia,serif" font-size="20" letter-spacing="7">A LITTLE UNIVERSE · A THOUSAND FEELINGS</text>
+<text x="96" y="282" fill="#fff8f0" font-family="Georgia,serif" font-size="79">Happy Birthday,</text>
+<text x="96" y="372" fill="#e9adc4" font-family="Georgia,serif" font-style="italic" font-size="100">Shabana.</text>
+<text x="101" y="448" fill="#d9c0ca" font-family="Arial,sans-serif" font-size="23" letter-spacing="1">A little world, made just for you.</text>
+<text x="101" y="545" fill="#c69bab" font-family="Arial,sans-serif" font-size="15" letter-spacing="5">MADE WITH LOVE, BY ZAID</text>
+</svg>
